@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
-  "apk": "https://raw.githubusercontent.com/yurivarichkin-oss/aodplus-updates/main/apk/AODPlus-1.3.apk",
-  "sha256": "009053b8b84f07c7a1b12e2b3ddc5824239ca5431d70c91a695608d0e8ddd7db",
-  "notes": "Прев'ю стилів, стилі iOS 6, автооновлення"
+  "versionCode": 5,
+  "versionName": "1.4",
+  "apk": "https://raw.githubusercontent.com/yurivarichkin-oss/aodplus-updates/main/apk/AODPlus-1.4.apk",
+  "sha256": "fc17fbf4c16cc8708d0062e9b1eb6ccff161eb140e415da7b8f5abea2f77c946",
+  "notes": "Редактор розташування віджетів (кнопка «Редагувати»), новий точковий віджет батареї"
 }
