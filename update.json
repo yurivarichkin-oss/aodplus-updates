@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "1.18",
-  "apk": "https://raw.githubusercontent.com/yurivarichkin-oss/aodplus-updates/main/apk/AODPlus-1.18.apk",
-  "sha256": "da413cb99057349c61efb263dadbf58178d8a328c224ca74a61e1c028353645c",
-  "notes": "Settings in the Nothing OS style, with a switch back to the classic look."
+  "versionCode": 20,
+  "versionName": "1.19",
+  "apk": "https://raw.githubusercontent.com/yurivarichkin-oss/aodplus-updates/main/apk/AODPlus-1.19.apk",
+  "sha256": "e22acfa7112bb18fb366aac54feabc42deedd7848d75613fb87325b24c096517",
+  "notes": "Crash reports are sent to the developer automatically (only the error, app and Android version, phone model; can be turned off in settings)."
 }
