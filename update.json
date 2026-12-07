@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "apk": "https://raw.githubusercontent.com/yurivarichkin-oss/aodplus-updates/main/apk/AODPlus-1.5.apk",
-  "sha256": "d07096e81f809ac456283320968d6e519aa9d4a11424b1456f72222788c87070",
-  "notes": "English language, smooth burn-in protection (can be turned off in settings)"
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apk": "https://raw.githubusercontent.com/yurivarichkin-oss/aodplus-updates/main/apk/AODPlus-1.6.apk",
+  "sha256": "0dec7807aceec715bab634af67e369f2ba292a0e286306cb948f29550d5ccd6a",
+  "notes": "Weather from your phone's weather app, new weather icons, no duplicate battery %"
 }
