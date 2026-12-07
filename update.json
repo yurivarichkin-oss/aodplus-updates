@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "1.11",
-  "apk": "https://raw.githubusercontent.com/yurivarichkin-oss/aodplus-updates/main/apk/AODPlus-1.11.apk",
-  "sha256": "c94e0f5c19d3848d0a50dc277d3cb7c8eb5beec16e76f45ca15f15569e52a116",
-  "notes": "Resize widgets in the layout editor (pinch or − / +). Polished English texts. Internal cleanup."
+  "versionCode": 13,
+  "versionName": "1.12",
+  "apk": "https://raw.githubusercontent.com/yurivarichkin-oss/aodplus-updates/main/apk/AODPlus-1.12.apk",
+  "sha256": "825ebdf1b3a0f9770ffe564dc9614f00609f65e4237f140dc3c3ab97dcb7934a",
+  "notes": "Resize widgets in the layout editor (pinch or − / +). Weather condition shown in the app's language. Polished English texts. Internal cleanup."
 }
