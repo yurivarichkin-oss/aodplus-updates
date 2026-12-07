@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "1.16",
-  "apk": "https://raw.githubusercontent.com/yurivarichkin-oss/aodplus-updates/main/apk/AODPlus-1.16.apk",
-  "sha256": "6863aa3572fa8ea5b67a08ed3017feb15b5f32742cca49608c1824eb6b2eb963",
-  "notes": "The AOD starts sooner after the screen turns off."
+  "versionCode": 18,
+  "versionName": "1.17",
+  "apk": "https://raw.githubusercontent.com/yurivarichkin-oss/aodplus-updates/main/apk/AODPlus-1.17.apk",
+  "sha256": "cfe8dee78d46f20ad91409608b7c475548afe90c5ba18f04c1801caf20c2f34d",
+  "notes": "Settings in the Nothing OS style, with a switch back to the classic look."
 }
