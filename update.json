@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
-  "apk": "https://raw.githubusercontent.com/yurivarichkin-oss/aodplus-updates/main/apk/AODPlus-1.6.apk",
-  "sha256": "0dec7807aceec715bab634af67e369f2ba292a0e286306cb948f29550d5ccd6a",
-  "notes": "Weather from your phone's weather app, new weather icons, no duplicate battery %"
+  "versionCode": 8,
+  "versionName": "1.7",
+  "apk": "https://raw.githubusercontent.com/yurivarichkin-oss/aodplus-updates/main/apk/AODPlus-1.7.apk",
+  "sha256": "602445d622a3aee70a7018dacd58384e51a75e23e2ca9c64460e626c09160d2d",
+  "notes": "Weather row shows only the condition (no \"See detailed forecast\" text from Google's weather card)."
 }
