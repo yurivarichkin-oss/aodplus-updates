@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "1.20",
-  "apk": "https://raw.githubusercontent.com/yurivarichkin-oss/aodplus-updates/main/apk/AODPlus-1.20.apk",
-  "sha256": "bd5d24f18ee5afdc47a291db881e86caf8214917e9e70ed070cbead742eb1b9c",
-  "notes": "Crash reports are sent to the developer automatically (only the error, app and Android version, phone model; can be turned off in settings)."
+  "versionCode": 22,
+  "versionName": "1.21",
+  "apk": "https://raw.githubusercontent.com/yurivarichkin-oss/aodplus-updates/main/apk/AODPlus-1.21.apk",
+  "sha256": "dd5936d0bcbe1ab3e4e2fc7a0d72fe8a8eff3394dc33b014d3eec2504a71e434",
+  "notes": "Crash reports that were already sent to the developer are no longer shown in settings."
 }
