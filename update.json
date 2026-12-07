@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
-  "apk": "https://raw.githubusercontent.com/yurivarichkin-oss/aodplus-updates/main/apk/AODPlus-1.8.apk",
-  "sha256": "8e8a1729326fa3225841f074f96edf5399db6312732df9988fff6500b8a76737",
-  "notes": "When no music is playing the AOD redraws only when the minute changes and uses the lowest refresh rate. Good for the \"Always\" mode with the stock AOD turned off."
+  "versionCode": 10,
+  "versionName": "1.9",
+  "apk": "https://raw.githubusercontent.com/yurivarichkin-oss/aodplus-updates/main/apk/AODPlus-1.9.apk",
+  "sha256": "0a7edc01e54c1494a88875574c4b3b7dfec7f5bcef76e2de5be6736cd3d10190",
+  "notes": "Fingerprint circle on the AOD: unlock straight from it (toggle in settings). The AOD closes as soon as the phone is unlocked."
 }
