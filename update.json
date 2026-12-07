@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "1.21",
-  "apk": "https://raw.githubusercontent.com/yurivarichkin-oss/aodplus-updates/main/apk/AODPlus-1.21.apk",
-  "sha256": "dd5936d0bcbe1ab3e4e2fc7a0d72fe8a8eff3394dc33b014d3eec2504a71e434",
-  "notes": "Crash reports that were already sent to the developer are no longer shown in settings."
+  "versionCode": 23,
+  "versionName": "1.22",
+  "apk": "https://raw.githubusercontent.com/yurivarichkin-oss/aodplus-updates/main/apk/AODPlus-1.22.apk",
+  "sha256": "c8f8c1b2ddfeea05d795c6f68179eecbe6dfcd06de4b76e4b739180aa831757a",
+  "notes": "Crash reports now include the phone's language."
 }
