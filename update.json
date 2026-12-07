@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "apk": "https://raw.githubusercontent.com/yurivarichkin-oss/aodplus-updates/main/apk/AODPlus-1.7.apk",
-  "sha256": "602445d622a3aee70a7018dacd58384e51a75e23e2ca9c64460e626c09160d2d",
-  "notes": "Weather row shows only the condition (no \"See detailed forecast\" text from Google's weather card)."
+  "versionCode": 9,
+  "versionName": "1.8",
+  "apk": "https://raw.githubusercontent.com/yurivarichkin-oss/aodplus-updates/main/apk/AODPlus-1.8.apk",
+  "sha256": "8e8a1729326fa3225841f074f96edf5399db6312732df9988fff6500b8a76737",
+  "notes": "When no music is playing the AOD redraws only when the minute changes and uses the lowest refresh rate. Good for the \"Always\" mode with the stock AOD turned off."
 }
