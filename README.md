@@ -23,6 +23,7 @@ The stock Nothing OS Always-On Display can't control music. AOD Plus replaces it
 - 🛡 Burn-in protection, pocket detection (proximity sensor)
 - Show the AOD **only while music is playing** or **always** when the screen turns off
 - Double-tap or swipe up to exit
+- ⚫ **Settings that look like Nothing OS**: grey cards, the Ndot headline font, Nothing-style switches (or a classic look, one tap away)
 - Automatic updates inside the app
 - English and Ukrainian (follows the phone language)
 
