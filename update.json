@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "1.15",
-  "apk": "https://raw.githubusercontent.com/yurivarichkin-oss/aodplus-updates/main/apk/AODPlus-1.15.apk",
-  "sha256": "fcc0aa1439ec06fdbc17424f8d2d7094744dcfbf94ce26610ebc9aba24fac9c8",
-  "notes": "The AOD no longer disappears right after the screen turns off (lock screen or a dark screen instead). Faster start."
+  "versionCode": 17,
+  "versionName": "1.16",
+  "apk": "https://raw.githubusercontent.com/yurivarichkin-oss/aodplus-updates/main/apk/AODPlus-1.16.apk",
+  "sha256": "6863aa3572fa8ea5b67a08ed3017feb15b5f32742cca49608c1824eb6b2eb963",
+  "notes": "The AOD starts sooner after the screen turns off."
 }
