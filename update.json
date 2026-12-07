@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "1.14",
-  "apk": "https://raw.githubusercontent.com/yurivarichkin-oss/aodplus-updates/main/apk/AODPlus-1.14.apk",
-  "sha256": "d33c670ff3fe498a09c509992bff018dfc6617f94a54fe1f9277772ad6e4299c",
-  "notes": "The AOD now really comes back after a failed fingerprint and the PIN screen."
+  "versionCode": 16,
+  "versionName": "1.15",
+  "apk": "https://raw.githubusercontent.com/yurivarichkin-oss/aodplus-updates/main/apk/AODPlus-1.15.apk",
+  "sha256": "fcc0aa1439ec06fdbc17424f8d2d7094744dcfbf94ce26610ebc9aba24fac9c8",
+  "notes": "The AOD no longer disappears right after the screen turns off (lock screen or a dark screen instead). Faster start."
 }
