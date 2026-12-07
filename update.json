@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
-  "apk": "https://raw.githubusercontent.com/yurivarichkin-oss/aodplus-updates/main/apk/AODPlus-1.9.apk",
-  "sha256": "0a7edc01e54c1494a88875574c4b3b7dfec7f5bcef76e2de5be6736cd3d10190",
-  "notes": "Fingerprint circle on the AOD: unlock straight from it (toggle in settings). The AOD closes as soon as the phone is unlocked."
+  "versionCode": 11,
+  "versionName": "1.10",
+  "apk": "https://raw.githubusercontent.com/yurivarichkin-oss/aodplus-updates/main/apk/AODPlus-1.10.apk",
+  "sha256": "36935b1a4a4218fd0d1545b4cf634da030022bbb139f5043be74ef1bdf1c6742",
+  "notes": "Touching the fingerprint circle brings up the system fingerprint prompt to unlock."
 }
