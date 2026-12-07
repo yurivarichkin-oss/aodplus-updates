@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "1.13",
-  "apk": "https://raw.githubusercontent.com/yurivarichkin-oss/aodplus-updates/main/apk/AODPlus-1.13.apk",
-  "sha256": "c59bbcb8b83a64db82c1b2119e48a470774522fa7f355b5b489fea1003771fb1",
-  "notes": "The AOD comes back if you lock the phone on the PIN screen after a failed fingerprint. No duplicate player icon among notifications. Fixed the Minimal player preview."
+  "versionCode": 15,
+  "versionName": "1.14",
+  "apk": "https://raw.githubusercontent.com/yurivarichkin-oss/aodplus-updates/main/apk/AODPlus-1.14.apk",
+  "sha256": "d33c670ff3fe498a09c509992bff018dfc6617f94a54fe1f9277772ad6e4299c",
+  "notes": "The AOD now really comes back after a failed fingerprint and the PIN screen."
 }
