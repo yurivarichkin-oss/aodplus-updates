@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "apk": "https://raw.githubusercontent.com/yurivarichkin-oss/aodplus-updates/main/apk/AODPlus-1.4.apk",
-  "sha256": "fc17fbf4c16cc8708d0062e9b1eb6ccff161eb140e415da7b8f5abea2f77c946",
-  "notes": "Редактор розташування віджетів (кнопка «Редагувати»), новий точковий віджет батареї"
+  "versionCode": 6,
+  "versionName": "1.5",
+  "apk": "https://raw.githubusercontent.com/yurivarichkin-oss/aodplus-updates/main/apk/AODPlus-1.5.apk",
+  "sha256": "d07096e81f809ac456283320968d6e519aa9d4a11424b1456f72222788c87070",
+  "notes": "English language, smooth burn-in protection (can be turned off in settings)"
 }
