@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "1.10",
-  "apk": "https://raw.githubusercontent.com/yurivarichkin-oss/aodplus-updates/main/apk/AODPlus-1.10.apk",
-  "sha256": "36935b1a4a4218fd0d1545b4cf634da030022bbb139f5043be74ef1bdf1c6742",
-  "notes": "Touching the fingerprint circle brings up the system fingerprint prompt to unlock."
+  "versionCode": 12,
+  "versionName": "1.11",
+  "apk": "https://raw.githubusercontent.com/yurivarichkin-oss/aodplus-updates/main/apk/AODPlus-1.11.apk",
+  "sha256": "c94e0f5c19d3848d0a50dc277d3cb7c8eb5beec16e76f45ca15f15569e52a116",
+  "notes": "Resize widgets in the layout editor (pinch or − / +). Polished English texts. Internal cleanup."
 }
