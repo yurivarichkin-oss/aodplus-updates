@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "1.12",
-  "apk": "https://raw.githubusercontent.com/yurivarichkin-oss/aodplus-updates/main/apk/AODPlus-1.12.apk",
-  "sha256": "825ebdf1b3a0f9770ffe564dc9614f00609f65e4237f140dc3c3ab97dcb7934a",
-  "notes": "Resize widgets in the layout editor (pinch or − / +). Weather condition shown in the app's language. Polished English texts. Internal cleanup."
+  "versionCode": 14,
+  "versionName": "1.13",
+  "apk": "https://raw.githubusercontent.com/yurivarichkin-oss/aodplus-updates/main/apk/AODPlus-1.13.apk",
+  "sha256": "c59bbcb8b83a64db82c1b2119e48a470774522fa7f355b5b489fea1003771fb1",
+  "notes": "The AOD comes back if you lock the phone on the PIN screen after a failed fingerprint. No duplicate player icon among notifications. Fixed the Minimal player preview."
 }
